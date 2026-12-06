@@ -1,0 +1,12 @@
+Fried parameter at zenith (typical night): 8.5 cm
+Downlink scintillation at 30 deg elevation: point 0.429, 1 m telescope 0.0023
+Elevation | Downlink loss | Uplink loss | Uplink beam wander
+     90 deg |       19.7 dB |     35.0 dB |             3.0 m
+     60 deg |       21.0 dB |     36.9 dB |             3.7 m
+     40 deg |       23.6 dB |     40.8 dB |             5.5 m
+     30 deg |       25.8 dB |     44.0 dB |             7.7 m
+     20 deg |       29.0 dB |     48.9 dB |            12.1 m
+Uplink at 40 deg elevation, mean loss 40.8 dB
+  Low background (y0 = 1e-6)      : no threshold     762 bit/s -> with threshold     839 bit/s (keeping 52 % of the time)
+  Moderate background (y0 = 1e-5) : no threshold       0 bit/s -> with threshold     334 bit/s (keeping 19 % of the time)
+  High background (y0 = 3e-5)     : no threshold       0 bit/s -> with threshold      56 bit/s (keeping 3 % of the time)
